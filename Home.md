@@ -1,5 +1,4 @@
-Welcome to the Interactive-Perodic-Table wiki!
-📘 Interactive Periodic Table
+Welcome to the 📘 Interactive Periodic Table
 
 An interactive periodic table web app built using HTML, CSS, and JavaScript.
 This project visually represents all chemical elements in their proper groups and periods, with interactive features for exploring details.
