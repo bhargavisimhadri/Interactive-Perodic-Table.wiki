@@ -1,6 +1,6 @@
-Welcome to the https://periodictable.ccbp.tech/
+Welcome to the 📘 Interactive Periodic Table.
 
-📘 Interactive Periodic Table
+https://periodictable.ccbp.tech/
 
 An interactive periodic table web app built using HTML, CSS, and JavaScript.
 This project visually represents all chemical elements in their proper groups and periods, with interactive features for exploring details.
